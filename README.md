@@ -16,6 +16,8 @@ It is based on [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) and o
 
 ## Build
 
+The app is written in Kotlin and Java. The Launcher3 base is mostly Java, and the parts added by Lawnchair and Snow Jasmine are mostly Kotlin. Both need the JDK to build.
+
 You need JDK 21 and the Android SDK. Clone the repository with its submodules, then run:
 
 ```
