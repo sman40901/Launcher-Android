@@ -1,0 +1,32 @@
+Snow Jasmine
+
+A home app for Android. It is based on Lawnchair and on Launcher3 from the Android Open Source Project.
+
+This version was modified by the Snow Jasmine project in 2026. It is not the original Lawnchair or Launcher3, and it is not affiliated with, or endorsed by, Lawnchair or Google.
+
+Licences
+
+The app as a whole is distributed under the GNU General Public License, version 3. The full text is in the file COPYING.
+
+Most of the files are under the Apache License, Version 2.0, and keep that licence. The full text is in the file LICENSE.txt. They are:
+- Launcher3 and the other Android code: copyright The Android Open Source Project.
+- Lawnchair code without a GPL header: copyright Lawnchair.
+
+These files carry a header of the GNU General Public License, version 3 or later:
+- lawnchair/src/app/lawnchair/flowerpot (sorts apps into categories)
+- lawnchair/src/app/lawnchair/font/FontCache.kt
+- lawnchair/src/app/lawnchair/font/googlefonts/GoogleFontsListing.kt
+- lawnchair/src/app/lawnchair/icons/shape
+- lawnchair/res/layout/all_apps_folder_application.xml
+- lawnchair/res/layout/all_apps_folder_icon.xml
+- lawnchair/res/drawable/ic_bug_notification.xml
+- lawnchair/res/drawable/ic_copy.xml
+- flowerpot/merge.py and flowerpot/playstore.py
+
+The calculator in the search is under the MIT License: copyright Keelar. Its text is in lawnchair/src/app/lawnchair/search/algorithms/data/calculator/LICENSE.
+
+The Inter font is under the SIL Open Font License, version 1.1: copyright The Inter Project Authors.
+
+The libraries and their licences are listed in the app, under About > Licences.
+
+There is no warranty, to the extent the law permits. See the licence texts.

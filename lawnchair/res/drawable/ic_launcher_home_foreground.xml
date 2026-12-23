@@ -1,0 +1,86 @@
+<!-- The logo of Snow Jasmine: a jasmine flower with snow crystal veins. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.88"
+        android:scaleY="0.88">
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="0">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M54,52C46.5,46 43.5,35 47,28.5C49,24.8 52,23.2 54,21.5C56,23.2 59,24.8 61,28.5C64.5,35 61.5,46 54,52Z" />
+            <path
+                android:pathData="M54,48L54,31M54,38L50.6,34.6M54,38L57.4,34.6"
+                android:strokeWidth="1.7"
+                android:strokeColor="#8DB8DD"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="72">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M54,52C46.5,46 43.5,35 47,28.5C49,24.8 52,23.2 54,21.5C56,23.2 59,24.8 61,28.5C64.5,35 61.5,46 54,52Z" />
+            <path
+                android:pathData="M54,48L54,31M54,38L50.6,34.6M54,38L57.4,34.6"
+                android:strokeWidth="1.7"
+                android:strokeColor="#8DB8DD"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="144">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M54,52C46.5,46 43.5,35 47,28.5C49,24.8 52,23.2 54,21.5C56,23.2 59,24.8 61,28.5C64.5,35 61.5,46 54,52Z" />
+            <path
+                android:pathData="M54,48L54,31M54,38L50.6,34.6M54,38L57.4,34.6"
+                android:strokeWidth="1.7"
+                android:strokeColor="#8DB8DD"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="216">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M54,52C46.5,46 43.5,35 47,28.5C49,24.8 52,23.2 54,21.5C56,23.2 59,24.8 61,28.5C64.5,35 61.5,46 54,52Z" />
+            <path
+                android:pathData="M54,48L54,31M54,38L50.6,34.6M54,38L57.4,34.6"
+                android:strokeWidth="1.7"
+                android:strokeColor="#8DB8DD"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="288">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M54,52C46.5,46 43.5,35 47,28.5C49,24.8 52,23.2 54,21.5C56,23.2 59,24.8 61,28.5C64.5,35 61.5,46 54,52Z" />
+            <path
+                android:pathData="M54,48L54,31M54,38L50.6,34.6M54,38L57.4,34.6"
+                android:strokeWidth="1.7"
+                android:strokeColor="#8DB8DD"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
+        <path
+            android:fillColor="#F5C64B"
+            android:pathData="M49,54a5,5 0,1 1,10 0a5,5 0,1 1,-10 0Z" />
+    </group>
+</vector>
